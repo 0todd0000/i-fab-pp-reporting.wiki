@@ -6,4 +6,17 @@ Plantar pressure (PP) technology is diverse, PP data are complex and voluminous,
 
 ## Introduction
 
-In 1998 the FootPressure Interest Group published a list of draft protocol guidelines for plantar pressure (PP) studies (Barnett 1998). While an excellent resource, this article has been cited relatively infrequently (Fig.1). This may be partly due to online inaccessibility, and it may be partly due to the paper’s ambitious scope: recommendations are made for all aspects of PP, from equipment to protocol to analysis, but are done so in a rather concise 3.5-pages. We believe that some recommendations would benefit from more extensive justification on mathematical and/or empirical grounds.
+In 1998 the FootPressure Interest Group published a list of draft protocol guidelines for plantar pressure (PP) studies (Barnett 1998). While an excellent resource, this article has been cited relatively infrequently (Fig.X). This may be partly due to online inaccessibility, and it may be partly due to the paper’s ambitious scope: recommendations are made for all aspects of PP, from equipment to protocol to analysis, but are done so in a rather concise 3.5-pages. We believe that some recommendations would benefit from more extensive justification on mathematical and/or empirical grounds.
+
+
+(Here are two example figures to show how they render in this wiki)
+
+![Figure1](https://github.com/0todd0000/i-fab-pp-reporting/blob/master/images/fig1.png)
+
+**Figure 1**:   Frequency of PP-related terms in PubMed search results.
+
+
+
+![Figure2](https://github.com/0todd0000/i-fab-pp-reporting/blob/master/images/fig2.png)
+
+**Figure 2**:   Recommended PP coordinate system.
